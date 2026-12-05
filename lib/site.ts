@@ -13,8 +13,8 @@ export const site = {
     "Bintang Petir Indonesia melayani penjualan dan pemasangan penangkal petir konvensional, elektrostatis, dan surge arrester untuk rumah, gedung, hingga area industri.",
   url: "https://www.bintangpetirindonesia.com",
   // Dipakai untuk WhatsApp dan telepon. Format internasional tanpa "+" atau spasi.
-  whatsapp: "6282110160333",
-  phoneDisplay: "0821-1016-0333",
+  whatsapp: "6281219199974",
+  phoneDisplay: "0812-1919-9974",
   email: "mandirisinaratap@gmail.com",
   address: ["Jl. Dr. Semeru Raya No. 6", "Grogol, Jakarta Barat"],
   // TODO
