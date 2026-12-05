@@ -15,7 +15,7 @@ export const site = {
   // Dipakai untuk WhatsApp dan telepon. Format internasional tanpa "+" atau spasi.
   whatsapp: "6281219199974",
   phoneDisplay: "0812-1919-9974",
-  email: "mandirisinaratap@gmail.com",
+  email: "bintangpetirindo12@gmail.com",
   address: ["Jl. Dr. Semeru Raya No. 6", "Grogol, Jakarta Barat"],
   // TODO
   hours: "Senin – Sabtu, 08.00 – 17.00 WIB",
